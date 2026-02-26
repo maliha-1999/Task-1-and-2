@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.dashboard {
+    width: 500px;
+    background: transparent;
+    border: 2px solid rgba(255,255,255,.2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 20px rgba(0,0,0,.2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+}
+
+.factory-card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.logout-btn {
+    margin-top: 30px;
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 40px;
+    background: #fff;
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+<h1>Factory Dashboard</h1>
+<div class="factory-card" id="factoryName"></div>
+<button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<script src="home.js"></script>
+</body>
+</html>
